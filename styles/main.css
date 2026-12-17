@@ -1,0 +1,408 @@
+@font-face{
+    font-family: 'Raleway';
+    src:url(../fonts/static/Raleway-Regular.ttf);
+}
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway';
+    background-color: white;
+}
+  /* Estilos para teléfonos móviles */
+@media only screen and (max-width: 640px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.paso img {
+        padding-top: 10%;
+        padding-bottom: 0%;
+        margin: 0;
+        height: 80%;
+    }
+    body div.paso h5{
+        margin: 0;
+        padding-top: 0%;
+        padding-bottom: 10%;
+    }
+    .vertical{
+        display: flex;
+        flex-direction: column;
+    }
+    .horizontal{
+        margin: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        box-shadow: none;
+    }
+    #horizontalid.horizontal{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        border: none;
+        box-shadow: none;
+        margin: 0;
+    }
+    #horizontalid.horizontal label{
+        width: 100%;
+        justify-content: space-around;
+    }
+    #horizontalid.horizontal label input{
+        border: 1px rgba(0, 0, 0, 0.551) solid;
+    }
+    p{
+        font-size: 0.9em;
+        margin: 0;
+    }
+    div.horizontal img{
+        width: 50%;
+        position: relative;
+        top: 5%;
+        right: 0;
+    }
+    body form {
+        height: 35vh;
+    }
+    form div {
+        height: 45%;
+        margin: 5%;
+        border: 1px black solid;
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center;
+        border-color: gray;
+        box-shadow: 1px 2px;
+    }
+        label.text {
+        width: 30%;
+        height: 40%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        margin-left: 5%;
+        margin-right: 10%;
+    }
+    body form div label {
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    body form div img {
+        width: 60%;
+    }
+    input[type=submit] {   
+        margin-left: 5%;
+        height: 20%;
+        border: 1px solid #f44c0e;
+        color: #fff;
+        background: tomato;
+        padding: 10px 20px;
+        border-radius: 3px;
+    }
+    input[type=submit]:hover {
+        background: #f44c0e;
+    }
+    div select#noMesa{
+        width: 60%;
+        overflow: hidden;
+    }
+}
+/* Estilos específicos para tabletas (ancho entre 640px y 768px) */
+@media screen and (min-width: 640px) and (max-width: 1024px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    header h2 {
+        font-size: 2em;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.paso img {
+        position: relative;
+        margin: 0;
+        top: 5%;
+        height: 80%;
+    }
+    div.paso h5 {
+        font-size: 1.4em;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        bottom: 5%;
+    }
+    .vertical{
+        display: flex;
+        flex-direction: column;
+    }
+    .horizontal{
+        width: 100%;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        box-shadow: none;
+    }
+    #horizontalid.horizontal{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        border: none;
+        box-shadow: none;
+        margin: 0;
+    }
+    #horizontalid.horizontal label{
+        width: 70%;
+        justify-content: space-around;
+    }
+    #horizontalid.horizontal label input{
+        width: 50%;
+        border: 1px rgba(0, 0, 0, 0.551) solid;
+    }
+    div.horizontal img{
+        padding-top: 15%;
+        height: 300%;
+        position: relative;
+        left: 0;
+    }
+    p{
+        font-size: 1.1em;
+        margin: 0;
+    }
+    body form {
+        height: 35vh;
+    }
+    form div {
+        height: 40%;
+        margin: 5%;
+        border: 1px black solid;
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center;
+        border-color: gray;
+        box-shadow: 1px 2px;
+    }
+    body form div input#local, input#domicilio, input#recoger{
+        width: 10vw;
+    }
+    label.text {
+        width: 100%;
+        height: 40%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: start;
+        margin-left: 5%;
+        margin-right: 10%;
+        font-size: 1.2em;
+    }
+    select#noMesa {
+        font-size: 1.2em;
+    }
+    body form div label {
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+    }
+    div label img {
+        height: 120%;
+    }
+    input[type=submit] {   
+        margin-left: 5%;
+        height: 20%;
+        border: 1px solid #f44c0e;
+        color: #fff;
+        background: tomato;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-size: 1.2em;
+    }
+    input[type=submit]:hover {
+        background: #f44c0e;
+    }
+}
+@media only screen and (min-width: 1025px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    header h2 {
+        font-size: 2.2em;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.paso img {
+        position: relative;
+        margin: 0;
+        top: 8%;
+        height: 80%;
+    }
+    div.paso h5 {
+        font-size: 1.8em;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        bottom: 10%;
+    }
+    
+    .vertical{
+        display: flex;
+        flex-direction: column;
+    }
+    .horizontal{
+        width: 100%;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        box-shadow: none;
+    }
+    #horizontalid.horizontal{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        border: none;
+        box-shadow: none;
+        margin: 0;
+    }
+    #horizontalid.horizontal label{
+        width: 70%;
+        justify-content: space-around;
+    }
+    #horizontalid.horizontal label input{
+        width: 50%;
+        border: 1px rgba(0, 0, 0, 0.551) solid;
+    }
+    div.horizontal img{
+        height: 300%;
+        position: relative;
+        left: 0;
+    }
+    p{
+        font-size: 1.4em;
+        margin: 0;
+    }
+    body form {
+        height: 35vh;
+    }
+    form div {
+        height: 46%;
+        margin: 2%;
+        border: 1px black solid;
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center;
+        border-color: gray;
+        box-shadow: 1px 2px;
+    }
+    body form div input#local, input#domicilio, input#recoger{
+        width: 10vw;
+    }
+    label.text {
+        width: 100%;
+        height: 40%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: start;
+        margin-left: 5%;
+        margin-right: 10%;
+        font-size: 1.5em;
+    }
+    select#noMesa {
+        font-size: 1.5em;
+    }
+    body form div label {
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+    }
+    div label img {
+        height: 120%;
+    }
+    input[type=submit] {   
+        margin-left: 5%;
+        height: 20%;
+        border: 1px solid #f44c0e;
+        color: #fff;
+        background: tomato;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-size: 1.5em;
+    }
+    input[type=submit]:hover {
+        background: #f44c0e;
+    }
+}

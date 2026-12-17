@@ -1,0 +1,399 @@
+@font-face{
+    font-family: 'Raleway';
+    src:url(../fonts/static/Raleway-Regular.ttf);
+}
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway';
+    background-color: white;
+}
+  /* Estilos para teléfonos móviles */
+@media only screen and (max-width: 640px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.cuadro {
+        display: flex;
+        flex-direction: column;
+        margin: 3%;
+        padding: 2%;
+        width: 90%;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    body div.seleccionInferior{
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: center;
+
+    }
+    div.tituloTipo{ 
+        height: 100%;
+    }
+    p#titulo {
+        margin: 0;
+        font-size: 1.5em;
+    }
+    p#descripcion {
+        margin: 5% 0 2% 0;
+        font-size: 0.8em;
+        color: rgb(56, 54, 54);
+    }
+    label#inputSelect {
+        width: 60%;
+    }
+    label#inputButton {
+        width: 30%;
+    }
+    p.seleccion {
+        font-size: 0.7em;
+    }
+    button.botonArchivo {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-top: 4%;
+        padding-bottom: 4%;
+        align-items: center;
+        background-color: rgba(0, 0, 0,0);
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        border-radius: 2px;
+    }
+    button.botonArchivo img{
+        width: 20%;
+    }
+    button.botonArchivo p{
+        margin: 0;
+        color: #287ce9;
+        font-size: 0.75em;
+        font-weight: 450;
+    }
+    img#uploadIcon {
+        filter: invert(54%) sepia(54%) saturate(6998%) hue-rotate(200deg) brightness(96%) contrast(89%);
+    }
+    div.continuar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+    input#buttonSubmit {
+        width: 38%;
+        height: 5vh;
+        background-color: #FFC11C;
+        color: white;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        border-radius: 4px;
+        box-shadow: none;
+    }
+    h5#precioTotal {
+        width: 50%;
+        margin: 2% 0 2% 0;
+    }
+    div.continuar div{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div h5.entregar{
+        margin: 2% 0 2% 0;
+        width: 25%;
+    }
+    div input[type='text']{
+        width: 60%;
+    }
+    div.final{
+        display: flex;
+        flex-direction: row;
+
+    }
+    input#envio {
+        display: none;
+    }
+}
+@media screen and (min-width: 640px) and (max-width: 1024px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+        font-size: 1.8em;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+        font-size: 1.5em;
+    }
+    body div.cuadro {
+        display: flex;
+        flex-direction: column;
+        margin: 3%;
+        padding: 2%;
+        width: 90%;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    body div.seleccionInferior{
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: center;
+
+    }
+    div.tituloTipo{ 
+        height: 100%;
+    }
+    p#titulo {
+        margin: 0;
+        font-size: 1.5em;
+    }
+    p#descripcion {
+        margin: 5% 0 2% 0;
+        font-size: 1.2em;
+        color: rgb(56, 54, 54);
+    }
+    label#inputSelect {
+        width: 60%;
+    }
+    label#inputButton {
+        width: 30%;
+    }
+    p.seleccion {
+        font-size: 1.1em;
+    }
+    button.botonArchivo {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-top: 4%;
+        padding-bottom: 4%;
+        align-items: center;
+        background-color: rgba(0, 0, 0,0);
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        border-radius: 2px;
+        font-size: 1.1em;
+    }
+    button.botonArchivo img{
+        width: 20%;
+    }
+    button.botonArchivo p{
+        margin: 0;
+        color: #287ce9;
+        font-size: 0.8em;
+        font-weight: 450;
+    }
+    img#uploadIcon {
+        filter: invert(54%) sepia(54%) saturate(6998%) hue-rotate(200deg) brightness(96%) contrast(89%);
+    }
+    div.continuar {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+    }
+    input#buttonSubmit {
+        width: 38%;
+        height: 5vh;
+        background-color: #FFC11C;
+        color: white;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        border-radius: 4px;
+        box-shadow: none;
+        font-size: 1.1em;
+    }
+    h5#precioTotal {
+        font-size: 1.1em;
+        width: 60%;
+        margin: 2% 0 2% 0;
+    }
+    div.continuar div{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div h5.entregar{
+        margin: 2% 0 2% 0;
+        width: 25%;
+    }
+    div input[type='text']{
+        width: 60%;
+    }
+    div.final{
+        display: flex;
+        flex-direction: row;
+
+    }
+    input#envio {
+        display: none;
+    }
+}
+@media only screen and (min-width: 1025px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+        font-size: 2.3em;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.cuadro {
+        display: flex;
+        flex-direction: column;
+        margin: 1% 2% 1% 2%;
+        padding: 1%;
+        width: 94%;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    body div.seleccionInferior{
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: center;
+    }
+    div.cuadro div {
+        height: 30%;
+    }
+    div.tituloTipo{ 
+        height: 100%;
+    }
+    p#titulo {
+        margin: 0;
+        font-size: 1.5em;
+    }
+    p#descripcion {
+        margin: 1% 0 1% 0;
+        font-size: 1em;
+        color: rgb(56, 54, 54);
+    }
+    p.seleccion {
+        font-size: 0.9em;
+    }
+    label#inputSelect {
+        width: 60%;
+    }
+    label#inputButton {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        width: 40%;
+    }
+    button.botonArchivo {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-top: 1%;
+        padding-bottom: 1%;
+        height: 2.5em;
+        align-items: center;
+        background-color: rgba(0, 0, 0,0);
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        border-radius: 2px;
+    }
+    button.botonArchivo img{
+        width: 20%;
+    }
+    button.botonArchivo p{
+        margin: 0;
+        color: #287ce9;
+        font-size: 1em;
+        font-weight: 450;
+    }
+    img#uploadIcon {
+        filter: invert(54%) sepia(54%) saturate(6998%) hue-rotate(200deg) brightness(96%) contrast(89%);
+    }
+    div.continuar {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+    }
+    input#buttonSubmit {
+        width: 38%;
+        height: 5vh;
+        background-color: #FFC11C;
+        color: white;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        border-radius: 4px;
+        box-shadow: none;
+    }
+    h5.precioTotal {
+        width: 70%;
+        margin: 2% 0 2% 0;
+    }
+    div.continuar div{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div h5.entregar{
+        margin: 2% 0 2% 0;
+        width: 25%;
+    }
+    div input[type='text']{
+        width: 60%;
+    }
+    div.final{
+        display: flex;
+        flex-direction: row;
+
+    }
+    input#envio {
+        display: none;
+    }
+}

@@ -1,0 +1,411 @@
+@font-face{
+    font-family: 'Raleway';
+    src:url(../../fonts/static/Raleway-Regular.ttf);
+}
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway';
+    background-color: white;
+}
+
+
+/* Mobile Devices in Portrait mode */
+@media only screen 
+  and (min-device-width: 320px) 
+  and (max-device-width: 480px)
+  and (orientation: portrait) { 
+    div.cover{
+        width: 100vw;
+        height: 100vh;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        padding: 5% 0% 5% 0%;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div div div.text{
+        height: 40%;
+    }
+    img{
+        width: 70%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        font-size: 1.3em;
+        padding: 0 5% 0 5% ;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+
+/* Mobile Devices in Landscape mode */
+@media only screen 
+  and (max-device-height: 480px) 
+  and (orientation: landscape) { 
+    div.cover{
+        width: 100%;
+        height: 100%;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 3% 0% 3% 0%;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        padding: 2% 0% 2% 0%;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div div div.text{
+        height: 40%;
+    }
+    img{
+        width: 70%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        padding: 0 5% 0 5% ;
+        font-size: 1.5em;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+
+/* Tablet Devices in Portrait mode */
+@media only screen 
+  and (min-device-width: 481px) 
+  and (max-device-width: 1024px)
+  and (orientation: portrait) { 
+    div.cover{
+        width: 100vw;
+        height: 100vh;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    img{
+        width: 70%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        padding: 0 5% 0 5% ;
+        font-size: 1.5em;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+
+/* Tablet Devices in Landscape mode */
+@media only screen 
+  and (min-device-height: 481px) 
+  and (max-device-height: 1024px)
+  and (orientation: landscape) { 
+    div.cover{
+        width: 100vw;
+        height: 100vh;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    img{
+        height: 30%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        padding: 0 5% 0 5% ;
+        font-size: 1.5em;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+/* Desktop Devices */
+@media only screen 
+  and (min-device-width: 1025px) { 
+    body{
+        font-family: 'Raleway';
+        background: #F7971E;  /* fallback for old browsers */
+        background: -webkit-linear-gradient(to right, #FFD200, #F7971E);  /* Chrome 10-25, Safari 5.1-6 */
+        background: linear-gradient(to right, #FFD200, #F7971E); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+        width: 100%;
+        height: 100%;
+    }
+    div.header{
+        display: flex;
+        flex-direction: row;
+        height: 5vh;
+        position: sticky;
+        top: 0;
+    }
+    .header h5{
+        color: black;
+        margin: 0;
+        background-color: white;
+        border-radius: 10px;
+        margin-top: 1vh;
+        padding-top: 1vh;
+        margin-left: 2vw;
+        margin-right: 1vw;
+        width: 92vw;
+        height: 3vh;
+        text-align: center;
+        border: 1px rgba(0, 0, 0, 0.35) solid;
+    }
+    div.iconContainer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        margin-left: 1vw;
+        margin-top: 1vh;
+        width: 4vw;
+        height: 4vh;
+        border: 1px rgba(0, 0, 0, 0.35) solid;
+        border-radius: 5px;
+    }
+    div.iconContainer a{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+    a img{
+        height: 60%;
+    }
+    div.content{
+        background-color: white;
+        overflow-y: scroll!important;
+        margin: 1vh 1vw 1vh 1vw;
+        width: 98vw;
+        height: 93vh;
+        border-radius: 10px;
+    }
+    div.mainTittle{
+        display: flex;
+        flex-direction: row;
+        height: 5vh;
+        align-items: center;
+        justify-content: center;
+    }
+    div.selection{
+        display: flex;
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: center;
+        width: 30vw;
+    }
+    .selection h5{
+        margin: 0;
+        padding: 1vh 1vw 1vh 1vw;
+    }
+    select{
+        font-family: 'Raleway';
+    }
+    table {
+        width: 100%;
+    }
+
+    thead tr th, tbody tr td{
+        width: 25%;
+    }
+    div.subTittle{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 1% 0 1% 0;
+    }
+    div.subTittle h5, div.subTittle h6{
+        font-size: 1.3em;
+    }
+    table.tableElements{
+        justify-items: center;
+        padding: 1% 0% 1% 0%;
+        width: 90%;
+        border: 1px black solid;
+        border-radius: 10px;
+        background: white;
+        text-decoration: none;
+        transition: background-color 0.5s;
+    }
+    table.tableElements:hover, table.tableElements:focus {
+        background-size: 100% 100%;
+        background-position: 0px 0px,0px 0px,0px 0px,0px 0px,0px 0px;
+        background-color: #FF7000FF;
+        color: white;
+    }
+    tr.tableRow td div{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    div.subMenu{
+        /* display: flex; */
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        width: 90%;
+        border: 1px black solid;
+        border-radius: 10px;
+        background: white;
+    }
+    div.subMenu h6{
+        margin-left: 5%;
+    }
+    div.subMenu select{
+        margin-left: 5%;
+        height: 80%;
+    }
+    div.subMenu button{
+        margin-left: 45%;
+    }
+    div.mainV{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+    }
+    div.mainV div.midH{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+    }
+    div.midH div.subH{
+        display: flex;
+        flex-direction: row;
+        width: 50%;
+    }
+    div.finalH button.guardar{
+        margin: 1vh 0 1vh 60% ;
+    }
+    div.tableTittle h5.elementDiv{
+        font-weight: 200;
+    }
+    div.subH{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+    }
+    div.tableV{
+        display: flex;
+        flex-direction: column;
+        width: 33.3%;
+    }
+    div.lastH{
+        display: flex;
+        flex-direction: row;
+    }
+    div.roundContainer{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        margin: 3%;
+        border: 1px black solid;
+        border-radius: 10px;
+    }
+    div.tableV div.elementoDiv h5{
+        font-weight: 250;
+    }
+    div img.medImg{
+        width: auto;
+        height: 100%;
+    }
+    div.midH div.innerV{
+        width: 94%;
+    }
+    div.midH div.innerV h6{
+        margin-top: 1%;
+        margin-bottom: 1%;
+    }
+    div.midH div.innerV div.flat{
+        padding: 1%;
+    }
+    /* width */
+    ::-webkit-scrollbar {
+        width: 1vw;
+        border-radius: 10px;
+    }
+    /* Track */
+    ::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+    }
+    ::-webkit-scrollbar-track, ::-webkit-scrollbar-thumb{
+        border-radius: 0 10px 10px 0;
+    }
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+        background: black; 
+    }
+    
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+        background: #555; 
+    }
+
+}

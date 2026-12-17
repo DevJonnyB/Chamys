@@ -1,0 +1,9 @@
+# Credenciales y configuración local
+conexion.php
+.env
+
+# Archivos del sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.code-workspace

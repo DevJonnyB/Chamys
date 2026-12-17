@@ -1,0 +1,1384 @@
+@font-face{
+    font-family: 'Raleway';
+    src:url(../fonts/static/Raleway-Regular.ttf);
+}
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway';
+    background-color: white;
+}
+  /* Estilos para teléfonos móviles */
+@media only screen and (max-width: 640px) {
+    /* Sección título y paso*/
+    body header {
+        position: sticky;
+        top: 0;
+        display: inline-flex;  
+        align-items: center;   
+        justify-content: center;
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    body div.paso {
+        position: sticky;
+        top:10vh;
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: row;  
+        align-items: center;  
+        justify-content: center; 
+        height: 8vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.paso h5{
+        width: 60%;
+    }
+    div button.botonMostrar {
+        height: 80%;
+        width: 30%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: 1px gray solid;
+        border-radius: 10px;
+        box-shadow: 1px 2px;
+    }
+    div button img {
+        height: 80%;
+    }
+    button.botonPago {
+        color: white;
+        position: fixed;
+        bottom:1vh;
+        right: 2vh;
+        display: flex;
+        flex-direction: row;
+        width: 25vh;
+        z-index: 9999;
+        background-color: #FFC11C;
+        border-radius: 10px;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    div.pago {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+    }
+    div.pago h5.pago {
+        padding-left: 1vh;
+        padding-right: 1vh;
+    }
+    div.pago div.imgPago {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+        height: 80%;
+        background-color: white;
+        border: 1px black solid;
+        border-radius: 20px;
+    }
+    div.imgPago img {
+        width: 2em;
+        height: 2em;
+    }
+    div.espacio {
+        height: 11vh;
+        background-color: #FF8800;
+    }
+    #lista {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(255, 250, 250, 1); 
+        z-index: 9998; 
+    }
+    #productos {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 60vh; /* Tamaño vertical del 80% */
+        background-color: rgba(255, 250, 250, 1);
+        overflow-y: scroll; /* Habilita el scroll vertical */
+    }
+    div#textoObservaciones{
+        height: 20vh;
+    }
+    div#lista h4{
+        margin-top: 1%;
+        margin-bottom: 1%;
+    }
+    textarea#observaciones{
+        width: 92%;
+        height: 60%;
+        margin-left: 2%;
+        padding: 0% 2%;
+    }
+    div#precioTotal {
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+    }
+    div#precioTotal h5#precioActual {
+        width: 50%;
+        padding-left: 20%;
+    }
+    div#precioTotal h5#total {
+        width: 30%;
+    }
+    div#botonAlimentos {
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+    }
+    div button.botonOcultar {
+        position: relative;
+        height: 8vh;
+        top: 12%;
+        width: 25%;
+        margin-bottom: 5%;
+        display: inline-flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: 1px black solid;
+        border-color: gray;
+        border-radius: 10px;
+        box-shadow: 1px 2px;
+    }
+    div button.botonOcultar img {
+        height: 40;
+        width: 30%;
+    }
+    /* Sección body */
+    /* div con imagen, nombre alimento y boton*/
+    div.tipoItem {
+        display: flex;
+        flex-direction: column;
+        background-color: beige;
+    }
+    div.listarItem {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+    }
+    div.listarItem h5 {
+        padding-left: 5%;
+    }
+    div.listarItem button {
+        margin-right: 5%;
+        padding: 0;
+        width: 40%;
+        border: none;
+        background-color: rgba(255,255,255,0);
+    }
+    button.mostrarHamburguesas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+    button.mostrarPastas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }   
+    button.mostrarEntradas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    button.mostrarBebidas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    button.mostrarDesayunos h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    div.tipoItem img.item {
+        height: 15%;
+        width: 100%;
+    }
+    /* iteración de divs hamburguesa*/
+    div.iterarItem {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid gray;
+    }
+    div.tituloItem {
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: start;
+    }
+    div.tituloItem h4 {
+        margin-top: 1%;
+        margin-left: 3%;
+        margin-bottom: 0;
+        width: 70%;
+    }
+    div.tituloItem h5 {
+        padding-left: 30%;
+        margin-top: 2%;
+        margin-bottom: 0;
+        width: 30%;
+        align-items: end;
+    }
+    div.descripcion p {
+        padding-left: 3%;
+
+    }
+    /* Sección definir estilos div cantidad */
+    div.cantidad {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    #mostrarTipo1.cantidad h4 {
+        width: 30%;
+    }
+    #mostrarTipo1.cantidad select {
+        width: 20%;
+    }
+    #mostrarTipo1.cantidad div.enviarEntrada {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #tipo3.cantidad h4 {
+        width: 30%;
+    }
+    #tipo3.cantidad select {
+        width: 20%;
+    }
+    #tipo3.cantidad div.enviarEntradaTipo3 {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div#tipo4sub1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 h4 {
+        width: 15%;
+        justify-items: center;
+        align-items: center;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 select#cantidadAlim41 {
+        width: 10%;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 select {
+        width: 20%;
+    }
+    #tipo4.cantidadAlim4Tipo1 div.enviarBebida {
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div#tipo4sub2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div#tipo4sub3 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div#tipo4sub3.cantidadAlim4Tipo3 select#opcionAlim49 {
+        width: 25%;
+    }
+    div#tipo4sub4 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    #tipo4sub4.cantidadAlim4Tipo4 select#opcionAlim45 {
+        width: 25%;
+    }
+    div#tipo4sub5 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub6 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub6 div.enviarBebida{
+        width: 30%;
+        padding-left: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub7 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    div#tipo4sub7 div.enviarBebida {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub7 h4#etiquetaCant {
+        margin-left: 4%;
+    }
+    div#tipo4sub8 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub1 div#enviarDesayuno {
+        width: 30%;
+        padding-left: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 div#enviarDesayuno {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 select.Alim5LineH {
+        width: 30%;
+    }
+    /* Sección enviar */
+    #tipo4.cantidadAlim4Tipo1 div.enviarBebida {
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div.cantidad h4 {
+        margin-left: 3%;
+    }
+    div.cantidad select {
+        margin-left: 5%;
+        height: 60%;
+    }
+    div.cantidad select.Alim3LineH {
+        margin-left: 5%;
+        margin-right: 5%;
+        height: 40%;
+        width: 35%;
+    }
+    div.enviarHamburguesa {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.enviarPasta {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div#enviarPasta2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 20%;
+    }
+    div#mostrarTipo1.cantidad div.enviarEntrada {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.enviarEntradaTipo3 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    button#borrarAlim {
+        width:10%; 
+        height:50%; 
+        background-color: rgba(255, 250, 250, 0); 
+        border: 0;
+        border-radius: 0;
+        align-items: center;
+        justify-items: center;
+    }
+    button#borrarAlim img {
+        width: 2em;
+        height: 2em;
+    }
+}
+@media screen and (min-width: 640px) and (max-width: 1024px) {
+    /* Sección título y paso*/
+    body header {
+        position: sticky;
+        top: 0;
+        display: inline-flex;  
+        align-items: center;   
+        justify-content: center;
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    body div.paso {
+        position: sticky;
+        top:10vh;
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: row;  
+        align-items: center;  
+        justify-content: center; 
+        height: 8vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.paso h5{
+        width: 60%;
+    }
+    div button.botonMostrar {
+        height: 80%;
+        width: 30%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: 1px gray solid;
+        border-radius: 10px;
+        box-shadow: 1px 2px;
+    }
+    div button img {
+        height: 80%;
+    }
+    button.botonPago {
+        color: white;
+        position: fixed;
+        bottom:1vh;
+        right: 2vh;
+        display: flex;
+        flex-direction: row;
+        width: 25vh;
+        z-index: 9999;
+        background-color: #FFC11C;
+        border-radius: 10px;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    div.pago {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+    }
+    div.pago h5.pago {
+        padding-left: 1vh;
+        padding-right: 1vh;
+    }
+    div.pago div.imgPago {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+        height: 80%;
+        background-color: white;
+        border: 1px black solid;
+        border-radius: 20px;
+    }
+    div.imgPago img {
+        width: 2em;
+        height: 2em;
+    }
+    div.espacio {
+        height: 11vh;
+        background-color: #FF8800;
+    }
+    #lista {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(255, 250, 250, 1); 
+        z-index: 9998; 
+    }
+    #productos {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 80vh; /* Tamaño vertical del 80% */
+        background-color: rgba(255, 250, 250, 1);
+        overflow-y: scroll; /* Habilita el scroll vertical */
+    }
+    div#precioTotal {
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+    }
+    div#precioTotal h5#precioActual {
+        width: 50%;
+        padding-left: 20%;
+    }
+    div#precioTotal h5#total {
+        width: 30%;
+    }
+    div#botonAlimentos {
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+    }
+    div button.botonOcultar {
+        position: relative;
+        height: 8vh;
+        top: 12%;
+        width: 25%;
+        margin-bottom: 5%;
+        display: inline-flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: 1px black solid;
+        border-color: gray;
+        border-radius: 10px;
+        box-shadow: 1px 2px;
+    }
+    div button.botonOcultar img {
+        height: 40;
+        width: 30%;
+    }
+    /* Sección body */
+    /* div con imagen, nombre alimento y boton*/
+    div.tipoItem {
+        display: flex;
+        flex-direction: row;
+        background-color: beige;
+        border: 2px rgba(0, 0, 0, 0.7) solid;
+    }
+    div.listarItem {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div.listarItem h5 {
+        padding-left: 5%;
+    }
+    div.listarItem button {
+        margin-right: 5%;
+        padding: 0;
+        width: 40%;
+        border: none;
+        background-color: rgba(255,255,255,0);
+    }
+    button.mostrarHamburguesas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+    button.mostrarPastas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }   
+    button.mostrarEntradas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    button.mostrarBebidas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    button.mostrarDesayunos h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    div.tipoItem img.item {
+        width: 50%;
+    }
+    /* iteración de divs hamburguesa*/
+    div.iterarItem {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid gray;
+    }
+    div.tituloItem {
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: baseline;
+    }
+    div.tituloItem h4 {
+        margin-top: 1%;
+        margin-left: 3%;
+        margin-bottom: 0;
+        width: 70%;
+    }
+    div.tituloItem h5 {
+        padding-left: 30%;
+        margin: 0;
+        width: 30%;
+        align-items: end;
+    }
+    div.descripcion p {
+        padding-left: 3%;
+
+    }
+    /* Sección definir estilos div cantidad */
+    div.cantidad {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    #mostrarTipo1.cantidad h4 {
+        width: 30%;
+    }
+    #mostrarTipo1.cantidad select {
+        width: 20%;
+    }
+    #mostrarTipo1.cantidad div.enviarEntrada {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #tipo3.cantidad h4 {
+        width: 30%;
+    }
+    #tipo3.cantidad select {
+        width: 20%;
+    }
+    #tipo3.cantidad div.enviarEntradaTipo3 {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div#tipo4sub1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 h4 {
+        width: 15%;
+        justify-items: center;
+        align-items: center;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 select#cantidadAlim41 {
+        width: 10%;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 select {
+        width: 20%;
+    }
+    #tipo4.cantidadAlim4Tipo1 div.enviarBebida {
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div#tipo4sub2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div#tipo4sub3 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div#tipo4sub3.cantidadAlim4Tipo3 select#opcionAlim49 {
+        width: 25%;
+    }
+    div#tipo4sub4 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    #tipo4sub4.cantidadAlim4Tipo4 select#opcionAlim45 {
+        width: 25%;
+    }
+    div#tipo4sub5 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub6 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub6 div.enviarBebida{
+        width: 30%;
+        padding-left: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub7 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    div#tipo4sub7 div.enviarBebida {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub7 h4#etiquetaCant {
+        margin-left: 4%;
+    }
+    div#tipo4sub8 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub1 div#enviarDesayuno {
+        width: 30%;
+        padding-left: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 div#enviarDesayuno {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 select.Alim5LineH {
+        width: 30%;
+    }
+    /* Sección enviar */
+    #tipo4.cantidadAlim4Tipo1 div.enviarBebida {
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div.cantidad h4 {
+        margin-left: 3%;
+    }
+    div.cantidad select {
+        margin-left: 5%;
+        height: 60%;
+    }
+    div.cantidad select.Alim3LineH {
+        margin-left: 5%;
+        margin-right: 5%;
+        height: 40%;
+        width: 35%;
+    }
+    div.enviarHamburguesa {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.enviarPasta {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div#enviarPasta2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 20%;
+    }
+    div#mostrarTipo1.cantidad div.enviarEntrada {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.enviarEntradaTipo3 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    button#borrarAlim {
+        width:10%; 
+        height:50%; 
+        background-color: rgba(255, 250, 250, 0); 
+        border: 0;
+        border-radius: 0;
+        align-items: center;
+        justify-items: center;
+    }
+    button#borrarAlim img {
+        width: 2em;
+        height: 2em;
+    }
+}
+@media only screen and (min-width: 1025px) {
+    body header {
+        position: sticky;
+        top: 0;
+        display: inline-flex;  
+        align-items: center;   
+        justify-content: center;
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+        font-size: 2.2em;
+    }
+    body div.paso {
+        position: sticky;
+        top:10vh;
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: row;  
+        align-items: center;  
+        justify-content: center; 
+        height: 8vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    body div.paso h5{
+        width: 60%;
+        font-size: 1.6em;
+        font-weight: 500;
+    }
+    div button.botonMostrar {
+        position: absolute;
+        right: 2%;
+        height: 80%;
+        width: 30%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: 1px gray solid;
+        border-radius: 10px;
+        box-shadow: 1px 2px;
+    }
+    div button img {
+        height: 80%;
+    }
+    button.botonPago {
+        color: white;
+        position: fixed;
+        bottom:1vh;
+        right: 2vh;
+        display: flex;
+        flex-direction: row;
+        width: 25vh;
+        z-index: 9999;
+        background-color: #FFC11C;
+        border-radius: 10px;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    div.pago {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+    }
+    div.pago h5.pago {
+        padding-left: 1vh;
+        padding-right: 1vh;
+    }
+    div.pago div.imgPago {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+        height: 80%;
+        background-color: white;
+        border: 1px black solid;
+        border-radius: 20px;
+    }
+    div.imgPago img {
+        width: 2em;
+        height: 2em;
+    }
+    div.espacio {
+        height: 11vh;
+        background-color: #FF8800;
+    }
+    #lista {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(255, 250, 250, 1); 
+        z-index: 9998; 
+    }
+    #productos {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 80vh; /* Tamaño vertical del 80% */
+        background-color: rgba(255, 250, 250, 1);
+        overflow-y: scroll; /* Habilita el scroll vertical */
+    }
+    div#precioTotal {
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+    }
+    div#precioTotal h5#precioActual {
+        width: 50%;
+        padding-left: 20%;
+    }
+    div#precioTotal h5#total {
+        width: 30%;
+    }
+    div#botonAlimentos {
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+    }
+    div button.botonOcultar {
+        position: relative;
+        height: 8vh;
+        top: 12%;
+        width: 25%;
+        margin-bottom: 5%;
+        display: inline-flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: 1px black solid;
+        border-color: gray;
+        border-radius: 10px;
+        box-shadow: 1px 2px;
+    }
+    div button.botonOcultar img {
+        height: 40;
+        width: 30%;
+    }
+    /* Sección body */
+    /* div con imagen, nombre alimento y boton*/
+    div.tipoItem {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        background-color: beige;
+        border: 2px rgba(0, 0, 0, 0.7) solid;
+    }
+    div.listarItem {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        font-size: 1.7em;
+    }
+    div.listarItem button {
+        font-size: 0.8em;
+        padding: 0;
+        width: 40%;
+        border: none;
+        background-color: rgba(255,255,255,0);
+    }
+    button.mostrarHamburguesas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+    button.mostrarPastas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }   
+    button.mostrarEntradas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    button.mostrarBebidas h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    button.mostrarDesayunos h5 {
+        padding: 5%;
+        border: 1px solid black;
+        border-radius: 10px;
+    }    
+    div.tipoItem img.item {
+        width: 50%;
+    }
+    /* iteración de divs hamburguesa*/
+    div.iterarItem {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid gray;
+    }
+    div.tituloItem {
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: center;
+    }
+    div.tituloItem h4 {
+        margin-top: 1%;
+        margin-left: 3%;
+        margin-bottom: 0;
+        width: 70%;
+    }
+    div.tituloItem h5 {
+        padding-left: 30%;
+        margin: 0;
+        width: 30%;
+        align-items: end;
+    }
+    div.descripcion p {
+        padding-left: 3%;
+
+    }
+    /* Sección definir estilos div cantidad */
+    div.cantidad {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    #mostrarTipo1.cantidad h4 {
+        width: 30%;
+    }
+    #mostrarTipo1.cantidad select {
+        width: 20%;
+    }
+    #mostrarTipo1.cantidad div.enviarEntrada {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #tipo3.cantidad h4 {
+        width: 30%;
+    }
+    #tipo3.cantidad select {
+        width: 20%;
+    }
+    #tipo3.cantidad div.enviarEntradaTipo3 {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div#tipo4sub1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 h4 {
+        width: 15%;
+        justify-items: center;
+        align-items: center;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 select#cantidadAlim41 {
+        width: 10%;
+    }
+    #tipo4sub1.cantidadAlim4Tipo1 select {
+        width: 20%;
+    }
+    #tipo4.cantidadAlim4Tipo1 div.enviarBebida {
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div#tipo4sub2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div#tipo4sub3 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    div#tipo4sub3.cantidadAlim4Tipo3 select#opcionAlim49 {
+        width: 25%;
+    }
+    div#tipo4sub4 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+    #tipo4sub4.cantidadAlim4Tipo4 select#opcionAlim45 {
+        width: 25%;
+    }
+    div#tipo4sub5 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub6 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub6 div.enviarBebida{
+        width: 30%;
+        padding-left: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub7 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    div#tipo4sub7 div.enviarBebida {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo4sub7 h4#etiquetaCant {
+        margin-left: 4%;
+    }
+    div#tipo4sub8 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub1 div#enviarDesayuno {
+        width: 30%;
+        padding-left: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 div#enviarDesayuno {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        justify-items: center;
+        align-items: center;
+    }
+    div#tipo5sub2 select.Alim5LineH {
+        width: 30%;
+    }
+    /* Sección enviar */
+    #tipo4.cantidadAlim4Tipo1 div.enviarBebida {
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    div.cantidad h4 {
+        margin-left: 3%;
+    }
+    div.cantidad select {
+        margin-left: 5%;
+        height: 60%;
+    }
+    div.cantidad select.Alim3LineH {
+        margin-left: 5%;
+        margin-right: 5%;
+        height: 40%;
+        width: 35%;
+    }
+    div.enviarHamburguesa {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.enviarPasta {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div#enviarPasta2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 20%;
+    }
+    div#mostrarTipo1.cantidad div.enviarEntrada {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.enviarEntradaTipo3 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    button#borrarAlim {
+        width:10%; 
+        height:50%; 
+        background-color: rgba(255, 250, 250, 0); 
+        border: 0;
+        border-radius: 0;
+        align-items: center;
+        justify-items: center;
+    }
+    button#borrarAlim img {
+        width: 2em;
+        height: 2em;
+    }
+}

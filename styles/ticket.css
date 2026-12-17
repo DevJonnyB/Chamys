@@ -1,0 +1,296 @@
+@font-face{
+    font-family: 'Raleway';
+    src:url(../fonts/static/Raleway-Regular.ttf);
+}
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway';
+    background-color: white;
+}
+  /* Estilos para teléfonos móviles */
+@media only screen and (max-width: 640px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+    }
+    div.pedido {
+        display: flex;
+        flex-direction: column;
+        margin: 2%;
+        padding: 1%;
+        width: 94%;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    div.tituloTicket{
+        display: flex;
+        flex-direction: row;
+    }
+    div.tituloTicket h6 {
+        font-size: 0.9em;
+    }
+    h6#titulo1 {
+        width: 60%;
+    }
+    h6#titulo2 {
+        width: 20%;
+        text-align: center;
+    }
+    div.elementoTicket {
+        display: flex;
+        flex-direction: row;
+        height: 100%;
+    }
+    h6.sub1 {
+        margin: 0;
+        padding-bottom: 3%;
+        width: 60%;
+    }
+    h6.sub2 {
+        margin: 0;
+        padding-bottom: 1%;
+        width: 20%;
+        text-align: center;
+    }
+    div.divTotal {
+        display: flex;
+        flex-direction: row;
+    }
+    h6.text {
+        margin-top: 0;
+        margin-bottom: 2%;
+        display: flex;
+        padding-left: 60%;
+        width: 20%;
+        justify-content: center;
+        align-items: center;
+    }
+    h6.textTotal {
+        margin-top: 0;
+        margin-bottom: 2%;
+        display: flex;
+        width: 20%;
+        justify-content: center;
+        align-items: center;
+    }
+    hr {
+        border: 0;
+        clear:both;
+        display:block;
+        width: 98%;
+        background-color:#000000;
+        height: 1px;
+    }
+}
+@media screen and (min-width: 640px) and (max-width: 1024px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+        font-size: 1.8em;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+        font-size: 1.4em;
+    }
+    div.pedido {
+        display: flex;
+        flex-direction: column;
+        margin: 2%;
+        padding: 1%;
+        width: 94%;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    div.tituloTicket{
+        display: flex;
+        flex-direction: row;
+    }
+    div.tituloTicket h6 {
+        font-size: 0.9em;
+    }
+    h6#titulo1 {
+        width: 60%;
+        margin: 1% 0% 2% 0%;
+    }
+    h6#titulo2 {
+        width: 20%;
+        text-align: center;
+        margin: 1% 0% 2% 0%;
+    }
+    div.elementoTicket {
+        display: flex;
+        flex-direction: row;
+        height: 100%;
+    }
+    h6.sub1 {
+        margin: 0;
+        padding-bottom: 1.5%;
+        width: 60%;
+    }
+    h6.sub2 {
+        margin: 0;
+        padding-bottom: 1.5%;
+        width: 20%;
+        text-align: center;
+    }
+    div.divTotal {
+        display: flex;
+        flex-direction: row;
+    }
+    h6.text {
+        margin-top: 0;
+        margin-bottom: 1%;
+        display: flex;
+        padding-left: 60%;
+        width: 20%;
+        justify-content: center;
+        align-items: center;
+    }
+    h6.textTotal {
+        margin-top: 0;
+        margin-bottom: 1%;
+        display: flex;
+        width: 20%;
+        justify-content: center;
+        align-items: center;
+    }
+    hr {
+        border: 0;
+        clear:both;
+        display:block;
+        width: 98%;
+        background-color:#000000;
+        height: 1px;
+    }
+}
+@media only screen and (min-width: 1025px) {
+    body header {
+        display: inline-flex;  
+        align-items: center;  
+        justify-content: center;  
+        width: 100%;
+        height: 10vh; 
+        background-color: #FFC11C;  
+        color: white;
+        font-size: 2.4em;
+    }
+    body div.paso {
+        box-sizing: border-box; 
+        width: 100%;
+        padding: 0; 
+        margin: 0;
+        display: flex;
+        flex-direction: column;  
+        align-items: center;  
+        justify-content: center; 
+        height: 10vh;
+        background-color: #FF8800;
+        color: white;
+        font-size: 1.8em;
+    }
+    div.pedido {
+        display: flex;
+        flex-direction: column;
+        margin: 2%;
+        padding: 1%;
+        width: 94%;
+        border: 1px rgba(0, 0, 0, 0.25) solid;
+        box-shadow: 2px 2.5px rgba(0, 0, 0,0.4);
+    }
+    div.tituloTicket{
+        display: flex;
+        flex-direction: row;
+    }
+    div.tituloTicket h6 {
+        font-size: 0.9em;
+    }
+    h6#titulo1 {
+        width: 60%;
+        margin: 1% 0% 2% 0%;
+    }
+    h6#titulo2 {
+        width: 20%;
+        text-align: center;
+        margin: 1% 0% 2% 0%;
+    }
+    div.elementoTicket {
+        display: flex;
+        flex-direction: row;
+        height: 100%;
+    }
+    h6.sub1 {
+        margin: 0;
+        padding-bottom: 1.5%;
+        width: 60%;
+    }
+    h6.sub2 {
+        margin: 0;
+        padding-bottom: 1.5%;
+        width: 20%;
+        text-align: center;
+    }
+    div.divTotal {
+        display: flex;
+        flex-direction: row;
+    }
+    h6.text {
+        margin-top: 0;
+        margin-bottom: 2%;
+        display: flex;
+        padding-left: 60%;
+        width: 20%;
+        justify-content: center;
+        align-items: center;
+    }
+    h6.textTotal {
+        margin-top: 0;
+        margin-bottom: 2%;
+        display: flex;
+        width: 20%;
+        justify-content: center;
+        align-items: center;
+    }
+    hr {
+        border: 0;
+        clear:both;
+        display:block;
+        width: 98%;
+        background-color:#000000;
+        height: 1px;
+    }
+}

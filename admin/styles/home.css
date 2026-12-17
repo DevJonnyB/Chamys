@@ -1,0 +1,276 @@
+@font-face{
+    font-family: 'Raleway';
+    src:url(../../fonts/static/Raleway-Regular.ttf);
+}
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway';
+    background-color: white;
+}
+
+
+/* Mobile Devices in Portrait mode */
+@media only screen 
+  and (min-device-width: 320px) 
+  and (max-device-width: 480px)
+  and (orientation: portrait) { 
+    div.cover{
+        width: 100vw;
+        height: 100vh;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        padding: 5% 0% 5% 0%;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div div div.text{
+        height: 40%;
+    }
+    img{
+        width: 70%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        font-size: 1.3em;
+        padding: 0 5% 0 5% ;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+
+/* Mobile Devices in Landscape mode */
+@media only screen 
+  and (max-device-height: 480px) 
+  and (orientation: landscape) { 
+    div.cover{
+        width: 100%;
+        height: 100%;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 3% 0% 3% 0%;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        padding: 2% 0% 2% 0%;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div div div.text{
+        height: 40%;
+    }
+    img{
+        width: 70%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        padding: 0 5% 0 5% ;
+        font-size: 1.5em;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+
+/* Tablet Devices in Portrait mode */
+@media only screen 
+  and (min-device-width: 481px) 
+  and (max-device-width: 1024px)
+  and (orientation: portrait) { 
+    div.cover{
+        width: 100vw;
+        height: 100vh;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    img{
+        width: 70%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        padding: 0 5% 0 5% ;
+        font-size: 1.5em;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+
+/* Tablet Devices in Landscape mode */
+@media only screen 
+  and (min-device-height: 481px) 
+  and (max-device-height: 1024px)
+  and (orientation: landscape) { 
+    div.cover{
+        width: 100vw;
+        height: 100vh;
+        background-color: #FF8800;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    div.cover div{
+        width: 90%;
+        height: 90%;
+        background-color: white;
+        border: 1px solid #00000064;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    img{
+        height: 30%;
+    }
+    div.cover div div.text{
+        border: none;
+    }
+    div.text h5{
+        padding: 0 5% 0 5% ;
+        font-size: 1.5em;
+        font-weight: lighter;
+        text-align: justify;
+    }
+}
+/* Desktop Devices */
+@media only screen 
+  and (min-device-width: 1025px) { 
+    body{
+        font-family: 'Raleway';
+        background: rgb(255,235,0);
+        background: radial-gradient(circle, rgba(255,235,0,1) 21%, rgba(255,159,0,1) 47%, rgba(255,136,0,1) 69%, rgba(243,135,3,1) 80%);
+    }
+    h4{
+        color: white;
+        text-shadow: -1px 0 rgba(0, 0, 0, 0.278), 0 1px rgba(0, 0, 0, 0.278), 1px 0 rgba(0, 0, 0, 0.278), 0 -1px rgba(0, 0, 0, 0.278);
+    }
+    h5{
+        font-weight: 450;
+        font-size: 1.2em
+    }
+    div.container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+    div.menu{
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5vh;
+        margin-bottom: 5vh;
+        width: 90vw;
+        height: 80vh;
+        border-radius: 10px;
+    }
+    div.gridContainer {
+        width: 100%;
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* 2 columnas */
+        grid-template-rows: 1fr 1fr; /* 2 filas */
+        justify-items: center;
+        align-items: center;
+    }
+    div.elemento{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 90%;
+        height: 90%;
+        border: 1px #ff880077 solid;
+        border-radius: 10px;
+    }
+    h4{
+        font-size: 2em;
+        font-weight: 350;
+        margin-top: 1vh;
+        margin-bottom: 0;
+    }
+    div.elemento h5{
+        font-size: 1.6em;
+        font-weight: 350;
+    }
+    div.elemento h6{
+        font-size: 1.4em;
+        font-weight: 250;
+    }
+    a{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    a.gradient-hover-effect {
+        background: #ffaa00;
+        color: #fff;
+        text-decoration: none;
+        transition: background-color 0.5s;
+        place-content: center;
+      }
+    a.gradient-hover-effect:hover, .gradient-hover-effect:focus {
+        background-size: 100% 100%;
+        background-position: 0px 0px,0px 0px,0px 0px,0px 0px,0px 0px;
+        background-color: #FF7000FF;
+        color: #fff;
+      }
+}
